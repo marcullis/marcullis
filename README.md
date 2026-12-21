@@ -1,16 +1,28 @@
-## Hi there 👋
+# Привет, я Альберт 👋
 
-<!--
-**marcullis/marcullis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Frontend-разработчик · Казань**
 
-Here are some ideas to get you started:
+Разрабатываю веб-интерфейсы на JavaScript, HTML и CSS. Работал над двумя коммерческими продуктами: ERP-платформой InstallPlan и ранним прототипом Brandlyo.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Проекты
+
+### [InstallPlan](https://installplan.com/) · Комсофтлаб
+*Frontend-разработчик, январь — декабрь 2024*
+
+- Верстал адаптивные интерфейсы, писал клиентскую логику и валидацию форм.
+- Работал над модулями аналитики и геопозиционирования, использовал WebSocket.
+- Участвовал в обсуждении архитектуры фронтенда и ограничений при переходе проекта от монолита к микросервисам.
+
+### [Brandlyo](https://www.brandlyo.io/)
+*Frontend-разработчик, февраль — июль 2025*
+
+Brandlyo помогает командам планировать и регулярно выпускать контент с учётом контекста бренда. Я подключился на старте: участвовал в проработке функциональности и разрабатывал интерфейсы основных разделов раннего прототипа на моковых данных.
+
+## Технологии и обучение
+
+- **Веб:** JavaScript, HTML, CSS, адаптивная вёрстка, WebSocket.
+- **Инструменты и данные:** Git, Linux, Docker, SQL.
+- **КГЭУ:** бакалавриат, технология разработки ПО.
+- **Школа 21:** изучал C и SQL, сейчас осваиваю iOS-разработку.
+
+Рассматриваю frontend-вакансии и стажировки в Казани или удалённо.
